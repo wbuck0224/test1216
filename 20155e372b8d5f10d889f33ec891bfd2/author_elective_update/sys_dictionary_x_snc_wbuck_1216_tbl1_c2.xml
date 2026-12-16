@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_dictionary action="DELETE" element="c2" table="x_snc_wbuck_1216_tbl1">
+        <active>true</active>
+        <array>false</array>
+        <attributes/>
+        <audit>false</audit>
+        <calculation/>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label>c2</column_label>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>c2</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <internal_type display_value="String">string</internal_type>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <name>x_snc_wbuck_1216_tbl1</name>
+        <next_element/>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 05:27:51</sys_created_on>
+        <sys_id>2dac52b72bcd5f10d889f33ec891bfda</sys_id>
+        <sys_name>c2</sys_name>
+        <sys_package display_value="wbuck_1216" source="x_snc_wbuck_1216">20155e372b8d5f10d889f33ec891bfd2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="wbuck_1216">20155e372b8d5f10d889f33ec891bfd2</sys_scope>
+        <sys_update_name>sys_dictionary_x_snc_wbuck_1216_tbl1_c2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 05:27:52</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_dictionary>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="wbuck_1216">20155e372b8d5f10d889f33ec891bfd2</application>
+        <file_path/>
+        <instance_id>843ef520fb65c75c1feef633beefdc39</instance_id>
+        <instance_name>empwbuckxd2</instance_name>
+        <name>sys_dictionary_x_snc_wbuck_1216_tbl1_c2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="DELETE" element="c2" table="x_snc_wbuck_1216_tbl1"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice/><choice_field/><choice_table/><column_label>c2</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>c2</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>x_snc_wbuck_1216_tbl1</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 05:27:51</sys_created_on><sys_id>2dac52b72bcd5f10d889f33ec891bfda</sys_id><sys_name>c2</sys_name><sys_package display_value="wbuck_1216" source="x_snc_wbuck_1216">20155e372b8d5f10d889f33ec891bfd2</sys_package><sys_policy/><sys_scope display_value="wbuck_1216">20155e372b8d5f10d889f33ec891bfd2</sys_scope><sys_update_name>sys_dictionary_x_snc_wbuck_1216_tbl1_c2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 05:27:52</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+        <payload_hash>1034897266</payload_hash>
+        <record_name>tbl1.c2</record_name>
+        <reverted_from/>
+        <source>e8e99eff2b8d5f10d889f33ec891bf1f</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 06:22:02</sys_created_on>
+        <sys_id>830926332bc19f10d889f33ec891bf53</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a27d83d9530000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 06:22:02</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>8b092633ddc19f10053957a8b233b951</update_guid>
+        <update_guid_history>8b092633ddc19f10053957a8b233b951:1034897266,6406ae7bef819f10f63534e8c658ebac:-1192834631,90f5aa7bd6819f103404fabf028d7fa0:1034897266,43dcdab78acd5f106cdc1c581e981fd9:-1192834631,252dd6f794cd5f105c78feca0ce71ebb:-1049546363,43dcdab78acd5f106cdc1c581e981fd9:-1192834631,e2bc96b748cd5f10632b988fade3d31c:1034897266,3dac92b7b4cd5f10de40857a4277203f:-1192834631,e9ac92b776cd5f108fad4176674c182e:-1875001927,a9ac92b776cd5f105784ad701dd93a06:1850131638</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 12:41:42</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>18dc72c1c0d24d3d9d4af2c4e3e77959</sys_id>
+        <sys_metadata>301fbb37834ddf10d18516447daad3f2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>C2</sys_name>
+        <sys_package display_value="wbuck_1216" source="x_snc_wbuck_1216">20155e372b8d5f10d889f33ec891bfd2</sys_package>
+        <sys_parent display_value="tbl1">0eb91aff2b8d5f10d889f33ec891bf0f</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="wbuck_1216">20155e372b8d5f10d889f33ec891bfd2</sys_scope>
+        <sys_scope_delete display_value="">19a00fdec6914d709b8e1e1e7a7cbe40</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_snc_wbuck_1216_tbl1_c2</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_snc_wbuck_1216_tbl1_c2">830926332bc19f10d889f33ec891bf53</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 12:41:42</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
