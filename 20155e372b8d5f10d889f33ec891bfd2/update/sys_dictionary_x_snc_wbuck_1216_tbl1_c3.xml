@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-    <sys_dictionary action="INSERT_OR_UPDATE" element="c2" table="x_snc_wbuck_1216_tbl1">
+    <sys_dictionary action="INSERT_OR_UPDATE" element="c3" table="x_snc_wbuck_1216_tbl1">
         <active>true</active>
         <array>false</array>
         <attributes/>
@@ -8,7 +8,7 @@
         <choice>0</choice>
         <choice_field/>
         <choice_table/>
-        <column_label>c2</column_label>
+        <column_label>c3</column_label>
         <comments/>
         <create_roles/>
         <default_value/>
@@ -21,7 +21,7 @@
         <dynamic_creation_script/>
         <dynamic_default_value/>
         <dynamic_ref_qual/>
-        <element>c2</element>
+        <element>c3</element>
         <element_reference>false</element_reference>
         <foreign_database/>
         <formula/>
@@ -47,14 +47,14 @@
         <staged>false</staged>
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-16 05:27:51</sys_created_on>
-        <sys_name>c2</sys_name>
+        <sys_created_on>2026-12-16 06:07:44</sys_created_on>
+        <sys_name>c3</sys_name>
         <sys_package display_value="wbuck_1216" source="x_snc_wbuck_1216">20155e372b8d5f10d889f33ec891bfd2</sys_package>
         <sys_policy/>
         <sys_scope display_value="wbuck_1216">20155e372b8d5f10d889f33ec891bfd2</sys_scope>
-        <sys_update_name>sys_dictionary_x_snc_wbuck_1216_tbl1_c2</sys_update_name>
+        <sys_update_name>sys_dictionary_x_snc_wbuck_1216_tbl1_c3</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-16 05:27:52</sys_updated_on>
+        <sys_updated_on>2026-12-16 06:07:45</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

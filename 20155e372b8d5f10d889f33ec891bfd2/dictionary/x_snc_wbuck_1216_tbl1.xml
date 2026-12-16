@@ -2,5 +2,6 @@
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="0eb91aff2b8d5f10d889f33ec891bf0f" label="tbl1" max_length="40" name="x_snc_wbuck_1216_tbl1" type="collection">
         <element label="c2" max_length="40" name="c2" type="string"/>
         <element label="c1" max_length="40" name="c1" type="string"/>
+        <element label="c3" max_length="40" name="c3" type="string"/>
     </element>
 </database>
